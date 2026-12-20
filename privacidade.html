@@ -10,39 +10,55 @@ h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2rem}small{color:#6b645a}
 </style>
 </head>
 <body>
+<p><a href="./">← Início</a></p>
 <h1>Política de Privacidade</h1>
 <p><small>Historia de Rodape Publicador · atualizada em 20 de dezembro de 2026</small></p>
 
 <p>O <strong>Historia de Rodape Publicador</strong> é uma ferramenta interna do canal
 <a href="https://www.youtube.com/@historiaderodape">História de Rodapé</a> no YouTube.
-Ela usa os Serviços de API do YouTube só para publicar e administrar os vídeos do próprio canal.
+Ela usa os <strong>Serviços de API do YouTube</strong> só para publicar e administrar os vídeos do próprio canal.
 Não é oferecida ao público e não atende outros usuários.</p>
 
-<h2>O que a ferramenta acessa</h2>
-<p>Com a autorização OAuth do dono do canal, a ferramenta envia vídeos, título, descrição, tags,
-legendas, miniatura e comentários do canal História de Rodapé, e lê os dados desses vídeos para
-conferir a publicação. Ela não acessa dados de espectadores nem de outros canais.</p>
+<h2>Uso dos Serviços de API do YouTube</h2>
+<p>Esta ferramenta usa os Serviços de API do YouTube. Ao usá-la, você concorda com os
+<a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>.
+Os dados tratados por meio da API também estão sujeitos à
+<a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>
+(<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
 
-<h2>Armazenamento e compartilhamento</h2>
-<p>O token de acesso fica só no computador do dono do canal. Nenhum dado obtido pela API é vendido,
-compartilhado com terceiros ou usado para publicidade. Não há cookies nem coleta de dados de visitantes.</p>
+<h2>Dados acessados, coletados e armazenados</h2>
+<p>Com a autorização OAuth do dono do canal (escopos <code>youtube.upload</code> e <code>youtube.force-ssl</code>),
+a ferramenta envia vídeos, título, descrição, tags, legendas, miniatura e comentários do canal História de Rodapé,
+e lê os dados desses vídeos (id, status de processamento e privacidade) para conferir a publicação.
+Ela não acessa dados de espectadores nem de outros canais, não usa cookies e não coleta dados de visitantes desta página.</p>
+<p>Fica guardado apenas, no computador do dono do canal: o token OAuth (<code>.youtube_token.json</code>) e o id de cada
+vídeo publicado (<code>publicado.json</code>). Nenhum outro dado da API é armazenado.</p>
 
-<h2>Revogação</h2>
-<p>O acesso pode ser revogado a qualquer momento em
-<a href="https://security.google.com/settings/security/permissions">permissões da Conta do Google</a>.</p>
+<h2>Uso e compartilhamento</h2>
+<p>Os dados são usados só para publicar e conferir os vídeos do canal. Nenhum dado obtido pela API é vendido,
+compartilhado com terceiros, usado para publicidade ou combinado com outras fontes.</p>
 
-<h2>Serviços do YouTube e do Google</h2>
-<p>O uso da ferramenta está sujeito aos <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>
-e à <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<h2>Revogação do acesso</h2>
+<p>O acesso pode ser revogado a qualquer momento na página de
+<a href="https://security.google.com/settings/security/permissions">permissões de segurança do Google</a>
+(<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>).</p>
+
+<h2>Exclusão de dados</h2>
+<p>Para excluir os dados guardados, basta revogar o acesso no link acima e apagar o arquivo do token;
+ou pedir a exclusão pelo contato abaixo, que é atendida em até 7 dias. Dados da API que deixem de ser
+necessários são apagados em até 30 dias, conforme as Políticas para Desenvolvedores dos Serviços de API do YouTube.</p>
 
 <h2>Contato</h2>
 <p>Pela página do canal: <a href="https://www.youtube.com/@historiaderodape">youtube.com/@historiaderodape</a>.</p>
 
 <hr>
 <p lang="en"><small><strong>English summary.</strong> Historia de Rodape Publicador is an internal tool of the
-História de Rodapé YouTube channel. It uses YouTube API Services only to upload and manage that channel's
-own videos, with the channel owner's OAuth consent. It accesses no viewer or third-party data, stores its
-token only on the owner's computer, and shares nothing with third parties. Access can be revoked at
-Google Account permissions. Use is subject to the YouTube Terms of Service and the Google Privacy Policy.</small></p>
+História de Rodapé YouTube channel. It uses YouTube API Services; by using it you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies. It only uploads and manages that
+channel's own videos with the owner's OAuth consent, stores only the OAuth token and published video ids on the
+owner's computer, shares nothing with third parties, and access can be revoked at
+<a href="https://security.google.com/settings/security/permissions">Google security settings</a>.
+Deletion requests are handled within 7 days.</small></p>
 </body>
 </html>
